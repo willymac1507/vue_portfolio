@@ -1,9 +1,14 @@
-<script setup lang="ts">
-import TheWelcome from '../components/TheWelcome.vue'
+<script lang="ts" setup>
+import PageHeader from '@/components/PageHeader.vue'
+import IntroSection from '@/components/IntroSection.vue'
+import ExperienceSection from '@/components/ExperienceSection.vue'
 </script>
 
 <template>
   <main>
-    <TheWelcome />
+    <PageHeader class="max-h-95.75 max-w-screen absolute inset-0" />
+
+    <IntroSection />
+    <ExperienceSection />
   </main>
 </template>
