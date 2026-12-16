@@ -2,6 +2,7 @@
 import PageHeader from '@/components/PageHeader.vue'
 import IntroSection from '@/components/IntroSection.vue'
 import ExperienceSection from '@/components/ExperienceSection.vue'
+import ProjectsSection from '@/components/ProjectsSection.vue'
 </script>
 
 <template>
@@ -10,5 +11,6 @@ import ExperienceSection from '@/components/ExperienceSection.vue'
 
     <IntroSection />
     <ExperienceSection />
+    <ProjectsSection />
   </main>
 </template>

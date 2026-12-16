@@ -29,15 +29,15 @@
 }
 
 @utility heading-xl {
-  @apply text-[88px] leading-22 tracking-[-2.5px]
+  @apply text-[88px] leading-22 tracking-[-2.5px] font-bold
 }
 
 @utility heading-lg {
-  @apply text-[48px] leading-14 tracking-[-1.5px]
+  @apply text-[48px] leading-14 tracking-[-1.5px] font-bold
 }
 
 @utility heading-md {
-  @apply text-[24px] leading-8 tracking-normal
+  @apply text-[24px] leading-8 tracking-normal font-bold
 }
 
 @utility body-lg {
