@@ -43,7 +43,7 @@ const projects: ComputedRef<Project[]> = computed(() => {
       mobileImageUrl: feedbackAppMobile,
       desktopImageUrl: feedbackAppDesktop,
       title: 'feedback app',
-      projectUrl: '#',
+      projectUrl: 'https://feedback.camelcase.uk/dashboard',
       repoUrl: 'https://github.com/willymac1507/fem_feedback',
       skills: ['Vue', 'Laravel', 'Inertia', 'Typescript', 'MySql', 'CSS', 'Responsive'],
     },
